@@ -2,7 +2,9 @@
 
 
 
-A collection of hands-on practical implementations, exercises and notes from my Generative AI learning journey.
+A collection of hands-on implementations, exercises and
+
+notes documenting my Generative AI learning journey.
 
 
 
@@ -10,27 +12,43 @@ A collection of hands-on practical implementations, exercises and notes from my 
 
 
 
-\- Large Language Models (LLMs)
+| Topic | Concepts |
 
-\- Prompt Engineering
+|---|---|
 
-\- LangChain Expression Language (LCEL)
+| LLM | Gemini, Hugging Face, Ollama |
 
-\- Retrieval-Augmented Generation (RAG)
+| Prompt Engineering | Prompt design and techniques |
 
-\- Document Loading and Chunking
+| LCEL | LangChain Expression Language |
 
-\- Text Cleaning and Normalization
+| RAG | Retrieval-Augmented Generation |
 
-\- Embeddings and Vector Stores
+| Pydantic | Data validation and structured outputs |
 
-\- Retrieval and Reranking
+| Memory | Conversational memory |
 
-\- Pydantic and Structured Outputs
+| AI Agents | Agent-based implementations |
 
-\- Conversational Memory
 
-\- AI Agents
+
+\## Repository Structure
+
+
+
+\- \*\*AI\_Agents/\*\* - AI agent implementations
+
+\- \*\*LCEL/\*\* - LangChain expressions and chains
+
+\- \*\*LLM/\*\* - Large Language Model implementations
+
+&#x20; - \*\*RAG/\*\* - Retrieval-Augmented Generation
+
+\- \*\*Memory/\*\* - Conversational memory
+
+\- \*\*Prompt\_Engineering/\*\* - Prompting techniques
+
+\- \*\*Pydantic/\*\* - Validation and structured outputs
 
 
 
@@ -56,9 +74,41 @@ A collection of hands-on practical implementations, exercises and notes from my 
 
 
 
-\## Status
+\## RAG Concepts
 
 
 
-Currently learning and continuously updating this repository with new concepts and practical implementations.
+\- Document Loading
+
+\- Text Cleaning and Normalization
+
+\- Chunking
+
+\- Embeddings
+
+\- Vector Stores
+
+\- Retrieval
+
+\- Reranking
+
+\- Generation
+
+
+
+\## Learning Status
+
+
+
+Currently learning and continuously updating this
+
+repository with new concepts and practical implementations.
+
+
+
+\## Author
+
+
+
+\*\*Daniel Athisaya Poun A C\*\*
 
